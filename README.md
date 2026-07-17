@@ -1,5 +1,15 @@
 # Gestão de Riscos em Projeto de Software
 
-Atividade da disciplina sobre Gestão de Riscos utilizando Inteligência Artificial Generativa.
+## Objetivo
+Este repositório contém os artefatos desenvolvidos para a atividade da disciplina de Gestão de Riscos em Projetos de Software.
 
-Aluno: Daniela Santos
+## Conteúdo
+- Registro de riscos
+- Plano de comunicação
+
+## Ferramentas utilizadas
+- GitHub
+- Inteligência Artificial Generativa (ChatGPT)
+
+## Autora
+Daniela Santos
